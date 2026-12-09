@@ -1,0 +1,587 @@
+﻿/* ========== Text Styles ========== */
+hr { color: #000000}
+body, table, span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+}
+span.rvts7
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts8
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts9
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts10, span.rvts10
+{
+ color: #000080;
+ text-decoration: underline;
+}
+span.rvts11
+{
+ color: #a0a0a0;
+}
+span.rvts12
+{
+ font-size: 15pt;
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-weight: bold;
+ color: #696969;
+}
+span.rvts13
+{
+ font-weight: bold;
+ color: #a0a0a0;
+}
+span.rvts14
+{
+ font-style: italic;
+ color: #a0a0a0;
+}
+span.rvts15
+{
+ font-size: 14pt;
+ color: #ff0000;
+}
+span.rvts16
+{
+ font-size: 14pt;
+ color: ;
+}
+span.rvts17
+{
+ font-size: 22pt;
+ font-family: 'Arial Rounded MT Bold';
+ font-weight: bold;
+ color: #ffffff;
+}
+span.rvts18
+{
+ font-size: 26pt;
+ font-weight: bold;
+}
+span.rvts19 /* Font Style */
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #c0c0c0;
+}
+a.rvts20, span.rvts20 /* Font Style */
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #6666ff;
+ text-decoration: underline;
+}
+span.rvts21
+{
+ font-size: 12pt;
+ color: #ffffff;
+}
+span.rvts22
+{
+ font-size: 12pt;
+ color: #ff0000;
+}
+span.rvts23
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+span.rvts24
+{
+ font-size: 11pt;
+ font-family: 'Times New Roman', 'Times', serif;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts25
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts26
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+a.rvts27, span.rvts27
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts27:hover { color: #0000ff; }
+a.rvts28, span.rvts28
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts28:hover { color: #0000ff; }
+span.rvts29
+{
+ font-size: 16pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+span.rvts30
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+span.rvts31
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+}
+span.rvts32
+{
+ font-size: 12pt;
+ font-family: 'Times New Roman', 'Times', serif;
+}
+span.rvts33
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-style: italic;
+}
+span.rvts34
+{
+ font-size: 4pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+}
+span.rvts35
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+}
+span.rvts36
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #000000;
+}
+span.rvts37
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+ color: #000000;
+ text-decoration: underline;
+}
+span.rvts38
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+}
+span.rvts39
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #ffffff;
+}
+a.rvts40, span.rvts40
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts40:hover { color: #0000ff; }
+span.rvts41
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ font-weight: bold;
+ text-decoration: underline;
+}
+a.rvts42, span.rvts42
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts43
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #ffffff;
+}
+a.rvts44, span.rvts44
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts45
+{
+ color: #ff0000;
+}
+span.rvts46
+{
+ font-size: 12pt;
+}
+span.rvts47
+{
+ font-size: 14pt;
+}
+a.rvts48, span.rvts48
+{
+ font-size: 14pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts48:hover { color: #0000ff; }
+span.rvts49
+{
+ font-size: 32pt;
+ font-family: 'helveticaneue-roman';
+}
+span.rvts50
+{
+ font-family: 'Times New Roman', 'Times', serif;
+}
+span.rvts51
+{
+ font-size: 14pt;
+ color: #ff0000;
+}
+a.rvts52, span.rvts52
+{
+ font-size: 14pt;
+ color: #ff0000;
+ text-decoration: underline;
+}
+a.rvts52:hover { color: #0000ff; }
+a.rvts53, span.rvts53
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts53:hover { color: #0000ff; }
+a.rvts54, span.rvts54
+{
+ font-size: 14pt;
+ color: #ff0000;
+ text-decoration: underline;
+}
+a.rvts54:hover { color: #0000ff; }
+span.rvts55
+{
+ font-size: 22pt;
+ font-weight: bold;
+ color: #ffffff;
+}
+span.rvts56
+{
+ font-size: 22pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #ffffff;
+}
+a.rvts57, span.rvts57
+{
+ font-size: 12pt;
+ font-family: 'Trebuchet MS', 'Helvetica', sans-serif;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts58, span.rvts58
+{
+ font-size: 14pt;
+ color: #ff0000;
+ text-decoration: underline;
+}
+span.rvts59
+{
+ font-family: 'Times New Roman', 'Times', serif;
+}
+a.rvts60, span.rvts60
+{
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts60:hover { color: #0000ff; }
+a.rvts61, span.rvts61
+{
+ font-size: 12pt;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts61:hover { color: #0000ff; }
+a.rvts62, span.rvts62
+{
+ font-size: 12pt;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts62:hover { color: #0000ff; }
+span.rvts63
+{
+ font-size: 12pt;
+ color: #000000;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+}
+.rvps3
+{
+ text-align: center;
+}
+.rvps4
+{
+ text-align: center;
+ background: #666699;
+}
+.rvps5 /* Paragraph Style */
+{
+ text-align: center;
+ border-color: #c0c0c0;
+ border-style: solid;
+ border-width: 1px;
+ border-right: none;
+ border-left: none;
+ padding: 2px 0px 2px 0px;
+ margin: 7px 0px 7px 0px;
+}
+.rvps6
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ margin: 0px 0px 0px 48px;
+}
+.rvps7
+{
+ text-align: center;
+ margin: 0px 0px 0px 48px;
+}
+.rvps8
+{
+ text-align: center;
+ margin: 0px 0px 0px 24px;
+}
+.rvps9
+{
+ margin: 0px 0px 0px 24px;
+}
+.rvps10
+{
+ text-align: center;
+ margin: 0px 0px 0px 5px;
+}
+.rvps11
+{
+ text-align: center;
+}
+.rvps12
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ margin: 0px 0px 0px 24px;
+}
+.rvps13
+{
+ margin: 0px 128px 0px 48px;
+}
+.rvps14
+{
+ margin: 7px 0px 7px 48px;
+}
+.rvps15
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+}
+.rvps16
+{
+}
+.rvps17
+{
+ text-align: center;
+ margin: 0px 0px 0px 5px;
+}
+.rvps18
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ margin: 0px 0px 0px 47px;
+}
+.rvps19
+{
+ text-align: center;
+}
+.rvps20
+{
+ text-align: center;
+ margin: 0px 0px 0px 47px;
+}
+.rvps21
+{
+ margin: 0px 0px 0px 48px;
+}
+.rvps22
+{
+ text-align: center;
+}
+.rvps23
+{
+ margin: 0px 0px 0px 94px;
+}
+.rvps24
+{
+ text-align: center;
+ line-height: 16px;
+ margin: 4px 0px 4px 0px;
+}
+.rvps25
+{
+ text-align: center;
+ margin: 7px 0px 7px 0px;
+}
+.rvps26
+{
+ text-align: center;
+ line-height: 16px;
+ margin: 4px 0px 4px 45px;
+}
+.rvps27
+{
+ text-align: center;
+ margin: 0px 0px 0px 40px;
+}
+.rvps28
+{
+ text-align: center;
+ line-height: 16px;
+ margin: 4px 0px 4px 1px;
+}
+.rvps29
+{
+ text-align: center;
+}
+.rvps30
+{
+ margin: 0px 0px 0px 34px;
+}
+.rvps31
+{
+ text-align: center;
+ margin: 0px 0px 0px 10px;
+}
+.rvps32
+{
+}
+.rvps33
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ margin: 0px 252px 0px 24px;
+}
+.rvps34
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ line-height: 16px;
+ margin: 0px 0px 0px 24px;
+}
+.rvps35
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ text-indent: -19px;
+ line-height: 1.50;
+ margin: 0px 0px 0px 43px;
+}
+.rvps36
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+ text-indent: -19px;
+ line-height: 16px;
+ margin: 0px 0px 0px 43px;
+}
+.rvps37
+{
+ text-align: center;
+ margin: 0px 0px 0px 200px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; margin-left: 19px; list-style-position: outside;}
+.list1 {text-indent: 5px; margin-left: 72px; list-style-position: outside;}
+.list2 {text-indent: 0px; margin-left: 53px; list-style-position: outside; list-style-type: square;}
+.list3 {text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: disc;}
+.list4 {text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: circle;}
+.list5 {text-indent: 0px; margin-left: 48px; list-style-position: outside; list-style-type: square;}
+.list6 {text-indent: 0px; margin-left: 24px; list-style-position: outside; list-style-type: disc;}

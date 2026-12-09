@@ -1,0 +1,323 @@
+/* ========== Apple-like TOC Styles ========== */
+
+/* Variables pour le thème Apple */
+:root {
+    --apple-blue: #007AFF;
+    --apple-gray: #8E8E93;
+    --apple-light-gray: #F2F2F7;
+    --apple-dark-gray: #1C1C1E;
+    --apple-background: #FFFFFF;
+    --apple-surface: #F8F9FA;
+    --apple-border: #E5E5EA;
+    --apple-shadow: rgba(0, 0, 0, 0.1);
+    --apple-radius: 8px;
+}
+
+/* Reset et styles de base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--apple-dark-gray);
+    background: var(--apple-surface);
+    margin: 0;
+    padding: 15px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container TOC */
+.toc-container {
+    background: var(--apple-background);
+    border-radius: var(--apple-radius);
+    padding: 20px;
+    box-shadow: 0 2px 10px var(--apple-shadow);
+    border: 1px solid var(--apple-border);
+    height: calc(100vh - 30px);
+    overflow-y: auto;
+}
+
+/* Header TOC */
+.toc-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--apple-border);
+    background: #666699;
+    color: white;
+    padding: 20px;
+    margin: -20px -20px 20px -20px;
+    border-radius: var(--apple-radius) var(--apple-radius) 0 0;
+}
+
+.toc-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    letter-spacing: -0.3px;
+}
+
+/* Tabs */
+#tabs {
+    margin-bottom: 20px;
+}
+
+#tabs .ui-widget-header {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--apple-border);
+    border-radius: 0;
+}
+
+#tabs .ui-tabs-nav {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#tabs .ui-tabs-nav li {
+    flex: 1;
+    margin: 0;
+}
+
+#tabs .ui-tabs-nav li a {
+    display: block;
+    padding: 12px 8px;
+    text-align: center;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--apple-gray);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: var(--apple-radius) var(--apple-radius) 0 0;
+}
+
+#tabs .ui-tabs-nav li.ui-state-active a {
+    background: var(--apple-background);
+    color: var(--apple-blue);
+    border-bottom-color: var(--apple-blue);
+    font-weight: 600;
+}
+
+#tabs .ui-tabs-nav li a:hover {
+    background: var(--apple-light-gray);
+    color: var(--apple-dark-gray);
+}
+
+#tabs .ui-tabs-panel {
+    background: var(--apple-background);
+    border: 1px solid var(--apple-border);
+    border-radius: var(--apple-radius);
+    padding: 15px;
+    margin-top: -1px;
+}
+
+/* Dynatree Tree */
+#tab-toc {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.ui-dynatree {
+    background: transparent;
+    border: none;
+}
+
+.ui-dynatree-container {
+    font-size: 13px;
+}
+
+.ui-dynatree-node {
+    padding: 2px 0;
+}
+
+.ui-dynatree-children {
+    padding-left: 18px;
+}
+
+.ui-dynatree-title {
+    color: var(--apple-dark-gray);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    display: inline-block;
+    font-weight: 400;
+}
+
+.ui-dynatree-title:hover {
+    background: var(--apple-light-gray);
+    color: var(--apple-blue);
+}
+
+.ui-dynatree-focused .ui-dynatree-title {
+    background: var(--apple-blue);
+    color: white;
+}
+
+.ui-dynatree-selected .ui-dynatree-title {
+    background: var(--apple-blue);
+    color: white;
+    font-weight: 500;
+}
+
+.ui-dynatree-folder .ui-dynatree-title {
+    font-weight: 600;
+}
+
+.ui-dynatree-icon {
+    margin-right: 6px;
+}
+
+/* Search */
+#tab-search {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.search-box {
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--apple-border);
+    border-radius: var(--apple-radius);
+    font-size: 13px;
+    font-family: inherit;
+    background: var(--apple-background);
+    transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--apple-blue);
+    box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+
+.search-results {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.search-results li {
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-bottom: 2px;
+    transition: background 0.2s ease;
+}
+
+.search-results li:hover {
+    background: var(--apple-light-gray);
+}
+
+.search-results a {
+    color: var(--apple-blue);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.search-results a:hover {
+    text-decoration: underline;
+}
+
+/* Index */
+#tab-index {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.index-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    columns: 2;
+    column-gap: 15px;
+}
+
+.index-list li {
+    padding: 4px 8px;
+    margin-bottom: 2px;
+    break-inside: avoid;
+}
+
+.index-list a {
+    color: var(--apple-blue);
+    text-decoration: none;
+    font-size: 12px;
+    display: block;
+    padding: 4px 0;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.index-list a:hover {
+    background: var(--apple-light-gray);
+    text-decoration: underline;
+}
+
+/* Scrollbar stylisée */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--apple-light-gray);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--apple-gray);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #636366;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.toc-container > * {
+    animation: slideIn 0.4s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .toc-container {
+        padding: 15px;
+    }
+    
+    .index-list {
+        columns: 1;
+    }
+    
+    #tabs .ui-tabs-nav li a {
+        font-size: 11px;
+        padding: 10px 6px;
+    }
+}

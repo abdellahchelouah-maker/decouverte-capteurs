@@ -1,0 +1,264 @@
+/* ========== Apple-like Design Styles ========== */
+
+/* Variables pour le thème Apple */
+:root {
+    --apple-blue: #007AFF;
+    --apple-gray: #8E8E93;
+    --apple-light-gray: #F2F2F7;
+    --apple-dark-gray: #1C1C1E;
+    --apple-background: #FFFFFF;
+    --apple-surface: #F8F9FA;
+    --apple-border: #E5E5EA;
+    --apple-shadow: rgba(0, 0, 0, 0.1);
+    --apple-radius: 8px;
+}
+
+/* Reset et styles de base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--apple-dark-gray);
+    background: var(--apple-background);
+    margin: 0;
+    padding: 20px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container principal */
+#topic_content {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--apple-surface);
+    border-radius: var(--apple-radius);
+    padding: 30px;
+    box-shadow: 0 4px 20px var(--apple-shadow);
+    border: 1px solid var(--apple-border);
+}
+
+/* Header */
+#topic_header {
+    background: #666699;
+    color: white;
+    padding: 30px;
+    margin: -30px -30px 30px -30px;
+    border-radius: var(--apple-radius) var(--apple-radius) 0 0;
+    position: relative;
+}
+
+#topic_header_content h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: -0.5px;
+    color: white;
+}
+
+#topic_breadcrumb {
+    margin-top: 12px;
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+#topic_breadcrumb a {
+    color: white;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+#topic_breadcrumb a:hover {
+    opacity: 0.8;
+}
+
+#topic_header_nav {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+#topic_header_nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+#topic_header_nav a:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+#topic_header_nav img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
+/* Footer */
+#topic_footer {
+    margin-top: 40px;
+    padding: 20px 0 0 0;
+    border-top: 1px solid var(--apple-border);
+    text-align: center;
+    color: var(--apple-gray);
+    font-size: 12px;
+}
+
+/* Styles de texte */
+.rvps3, .rvps4, .rvps5, .rvps6, .rvps7 {
+    margin-bottom: 16px;
+}
+
+.rvts17 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--apple-dark-gray);
+    letter-spacing: -0.3px;
+}
+
+.rvts19, .rvts20, .rvts21, .rvts22, .rvts23 {
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--apple-dark-gray);
+}
+
+.rvts19 {
+    font-weight: 500;
+}
+
+.rvts20 {
+    color: var(--apple-blue);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.rvts20:hover {
+    color: #0051D5;
+    text-decoration: underline;
+}
+
+/* Tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: var(--apple-radius);
+    overflow: hidden;
+    box-shadow: 0 2px 10px var(--apple-shadow);
+}
+
+td {
+    padding: 15px;
+    border: 1px solid var(--apple-border);
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--apple-radius);
+    box-shadow: 0 2px 10px var(--apple-shadow);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Centrage automatique des images et tableaux */
+.rvps3 img, .rvps4 img, .rvps5 img, .rvps6 img, .rvps7 img {
+    display: block;
+    margin: 20px auto;
+}
+
+.rvps3 table, .rvps4 table, .rvps5 table, .rvps6 table, .rvps7 table {
+    margin: 20px auto;
+}
+
+/* Liens */
+a {
+    color: var(--apple-blue);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    color: #0051D5;
+    text-decoration: underline;
+}
+
+/* Scrollbar stylisée */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--apple-light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--apple-gray);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #636366;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#topic_content > * {
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    #topic_content {
+        padding: 20px;
+    }
+    
+    #topic_header {
+        padding: 20px;
+        margin: -20px -20px 20px -20px;
+    }
+    
+    #topic_header_content h1 {
+        font-size: 24px;
+    }
+    
+    #topic_header_nav {
+        position: static;
+        margin-top: 15px;
+        justify-content: center;
+    }
+}
