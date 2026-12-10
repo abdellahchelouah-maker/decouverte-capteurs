@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animation Flash — Ruffle</title>
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #1b1b1b; color: white; font-family: Arial, sans-serif; }
+    #status { padding: 12px 16px; text-align: center; }
+    #container { display: flex; justify-content: center; align-items: center; min-height: calc(100vh - 50px); }
+    ruffle-player { max-width: 100%; max-height: 90vh; }
+  </style>
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = {
+      autoplay: "on",
+      unmuteOverlay: "hidden",
+      letterbox: "on",
+      polyfills: true
+    };
+  </script>
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+<body>
+  <div id="status">Chargement de l'animation…</div>
+  <div id="container"></div>
+  <script>
+    const allowed = new Set([
+      "detect-contact.swf", "hall.swf", "incremental.swf", "inductif.swf",
+      "inter.swf", "magnetique.swf", "numerique.swf", "photoelectrique.swf",
+      "Store Somfy simulation.swf"
+    ]);
+
+    const params = new URLSearchParams(window.location.search);
+    const swfName = params.get("swf") || "";
+    const status = document.getElementById("status");
+    const container = document.getElementById("container");
+
+    if (!allowed.has(swfName)) {
+      status.textContent = "Animation SWF non reconnue.";
+    } else if (!window.RufflePlayer) {
+      status.textContent = "Impossible de charger Ruffle.";
+    } else {
+      status.textContent = swfName;
+      const ruffle = window.RufflePlayer.newest();
+      const player = ruffle.createPlayer();
+      player.style.width = "960px";
+      player.style.height = "600px";
+      container.appendChild(player);
+      player.ruffle().load("swf/" + encodeURIComponent(swfName));
+    }
+  </script>
+</body>
+</html>
